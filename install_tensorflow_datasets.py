@@ -10,3 +10,4 @@ ds = tfds.load('mnist', split='train', as_supervised=True, shuffle_files=True)
 ds = ds.shuffle(1000).batch(128).prefetch(10).take(5)
 for image, label in ds:
     pass
+
